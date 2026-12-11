@@ -7,7 +7,7 @@ author:
   - Kieran B. J. Dunne
   - Michelle O’Donnell
   - Samuel Muñoz
-date: 2024-06-11
+date: 2024-07
 details: "Paleoceanography and Paleoclimatology"
 year: 2024
 volume: "39"
@@ -36,7 +36,7 @@ The Mississippi River is a vital economic corridor used for generating hydroelec
 
 ```bibtex
 @article{murphy_mrb:2024,
-  file = {/Users/jd82/Zotero/storage/4B2AZKIE/extracted-docling.md;/Users/jd82/Zotero/storage/SS2V4K2Q/Murphy et al. - 2024 - Competing Influences of Land Use and Greenhouse Ga.pdf;/Users/jd82/Zotero/storage/SZBJMWQE/extracted-docling.md},
+  file = {/Users/jdossgollin/Zotero/storage/SS2V4K2Q/Murphy et al. - 2024 - Competing Influences of Land Use and Greenhouse Ga.pdf},
   langid = {english},
   urldate = {2024-07-25},
   url = {https://onlinelibrary.wiley.com/doi/abs/10.1029/2024PA004902},
@@ -45,9 +45,9 @@ The Mississippi River is a vital economic corridor used for generating hydroelec
   pages = {e2024PA004902},
   number = {7},
   volume = {39},
-  shortjournal = {Paleoceanogr. Paleoclimatology},
+  shortjournal = {Paleoceanogr. Paleoclimatol.},
   journaltitle = {Paleoceanography and Paleoclimatology},
-  date = {2024-06-11},
+  date = {2024-07},
   author = {Murphy, Kelsey and Dee, Sylvia and Doss-Gollin, James and Dunne, Kieran B. J. and O’Donnell, Michelle and Muñoz, Samuel},
   shorttitle = {Mrb},
   title = {Competing Influences of Land Use and Greenhouse Gas Emissions on Mississippi River Basin Hydroclimate Simulated over the Last Millennium},

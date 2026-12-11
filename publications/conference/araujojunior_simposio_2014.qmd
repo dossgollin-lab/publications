@@ -31,7 +31,7 @@ Este trabalho tem como objetivo avaliar a persistência da seca meteorológica a
 
 ```bibtex
 @inproceedings{araujojunior_simposio:2014,
-  file = {/Users/jd82/Zotero/storage/62MZXVD3/Araújo Júnior et al-Análise dos eventos de seca no Nordeste Setentrional Brasileiro com base no.pdf},
+  file = {/Users/jdossgollin/Zotero/storage/62MZXVD3/Araújo Júnior et al-Análise dos eventos de seca no Nordeste Setentrional Brasileiro com base no.pdf},
   open = {true},
   langid = {english},
   doi = {10.13140/rg.2.1.4610.7685},

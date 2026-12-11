@@ -33,7 +33,7 @@ Classical approaches for flood prediction apply numerical methods for the soluti
 
 ```bibtex
 @article{kazadi_floodgnn-gru:2024,
-  file = {/Users/jd82/Zotero/storage/AEVJF98B/Kazadi et al. - 2024 - FloodGNN-GRU a spatio-temporal graph neural network for flood prediction.pdf;/Users/jd82/Zotero/storage/JXBK5266/Kazadi et al. - 2024 - FloodGNN-GRU a spatio-temporal graph neural netwo.pdf},
+  file = {/Users/jdossgollin/Zotero/storage/AEVJF98B/Kazadi et al. - 2024 - FloodGNN-GRU a spatio-temporal graph neural network for flood prediction.pdf;/Users/jdossgollin/Zotero/storage/JXBK5266/Kazadi et al. - 2024 - FloodGNN-GRU a spatio-temporal graph neural netwo.pdf},
   langid = {english},
   urldate = {2024-11-13},
   url = {https://www.cambridge.org/core/journals/environmental-data-science/article/floodgnngru-a-spatiotemporal-graph-neural-network-for-flood-prediction/93BA1DA8D6ECC93D985656C3BC1EA3DE},

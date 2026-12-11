@@ -9,7 +9,8 @@ author:
 date: 2025-01-01
 details: "IEEE Transactions on Geoscience and Remote Sensing"
 year: 2025
-pages: "1--1"
+volume: "63"
+pages: "4110211"
 bibliography: ../../my-papers.bib
 csl: ../../american-geophysical-union.csl
 nocite: "@liu_generative:2025"
@@ -33,13 +34,14 @@ Understanding the risks posed by extreme rainfall events requires analysis of pr
 
 ```bibtex
 @article{liu_generative:2025,
-  file = {/Users/jd82/Zotero/storage/5C2DCIH9/Liu et al. - 2025 - Downscaling Extreme Precipitation with Wasserstein Regularized Diffusion.pdf},
+  file = {/Users/jdossgollin/Zotero/storage/KV4VYCY3/Liu et al. - 2025 - Downscaling extreme precipitation with wasserstein regularized diffusion.pdf},
   langid = {english},
   urldate = {2025-09-20},
   url = {https://ieeexplore.ieee.org/document/11172297},
   doi = {10.1109/TGRS.2025.3611872},
   issn = {1558-0644},
-  pages = {1--1},
+  pages = {4110211},
+  volume = {63},
   shortjournal = {IEEE Trans. Geosci. Remote Sens.},
   journaltitle = {IEEE Transactions on Geoscience and Remote Sensing},
   date = {2025},

@@ -34,7 +34,7 @@ Pollack et al., (2025). UNSAFE: An UNcertain Structure And Fragility Ensemble fr
 
 ```bibtex
 @article{pollack_unsafe:2025,
-  file = {/Users/jd82/Zotero/storage/2G3IICRB/extracted-docling.md;/Users/jd82/Zotero/storage/KPA52VVI/Pollack et al. - 2025 - UNSAFE An UNcertain Structure And Fragility Ensemble framework for property-level flood risk estima.pdf},
+  file = {/Users/jdossgollin/Zotero/storage/KPA52VVI/Pollack et al. - 2025 - UNSAFE An UNcertain Structure And Fragility Ensemble framework for property-level flood risk estima.pdf},
   langid = {english},
   urldate = {2025-11-13},
   url = {https://joss.theoj.org/papers/10.21105/joss.07527},
@@ -43,7 +43,7 @@ Pollack et al., (2025). UNSAFE: An UNcertain Structure And Fragility Ensemble fr
   pages = {7527},
   number = {115},
   volume = {10},
-  shortjournal = {J. Open Source Softw.},
+  shortjournal = {J. Open Source Software},
   journaltitle = {Journal of Open Source Software},
   date = {2025-11-13},
   author = {Pollack, Adam and Doss-Gollin, James and Srikrishnan, Vivek and Keller, Klaus},

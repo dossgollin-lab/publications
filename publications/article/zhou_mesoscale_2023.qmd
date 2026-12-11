@@ -7,7 +7,7 @@ author:
   - Lu Liu
   - Lauren Stadler
   - Qilin Li
-date: 2023-04-24
+date: 2023-05
 details: "Water Resources Research"
 year: 2023
 volume: "59"
@@ -41,7 +41,7 @@ It is widely acknowledged that distributed water systems (DWSs), which integrate
 
 ```bibtex
 @article{zhou_mesoscale:2023,
-  file = {/Users/jd82/Zotero/storage/5UBC8NMA/extracted-pymupdf.md;/Users/jd82/Zotero/storage/5Y7ICXAN/Zhou et al. - 2023 - Mesoscale modeling of distributed water systems en.pdf},
+  file = {/Users/jdossgollin/Zotero/storage/5Y7ICXAN/Zhou et al. - 2023 - Mesoscale modeling of distributed water systems en.pdf},
   repo = {https://github.com/Zhouxiaomu33/Mesoscale-water-distribution-network-modeling},
   preprint = {http://www.essoar.org/doi/10.1002/essoar.10512641.1},
   open = {true},
@@ -54,7 +54,7 @@ It is widely acknowledged that distributed water systems (DWSs), which integrate
   volume = {59},
   shortjournal = {Water Resour. Res.},
   journaltitle = {Water Resources Research},
-  date = {2023-04-24},
+  date = {2023-05},
   author = {Zhou, Xiangnan and Duenas-Osorio, Leonardo and Doss-Gollin, James and Liu, Lu and Stadler, Lauren and Li, Qilin},
   shorttitle = {Mesoscale},
   title = {Mesoscale Modeling of Distributed Water Systems Enables Policy Search},

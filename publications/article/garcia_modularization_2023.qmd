@@ -5,7 +5,7 @@ author:
   - A. Juan
   - "**J. Doss-Gollin**"
   - P. Bedient
-date: 2023-03-20
+date: 2023-12-31
 details: "Engineering Applications of Computational Fluid Mechanics"
 year: 2023
 volume: "17"
@@ -34,7 +34,7 @@ Hydrodynamic model outputs are used in urban flood risk modelling, flood alert s
 
 ```bibtex
 @article{garcia_modularization:2023,
-  file = {/Users/jd82/Zotero/storage/WC95UX6X/Garcia et al. - 2023 - Leveraging mesh modularization to lower the comput.pdf},
+  file = {/Users/jdossgollin/Zotero/storage/WC95UX6X/Garcia et al. - 2023 - Leveraging mesh modularization to lower the comput.pdf},
   langid = {english},
   urldate = {2023-07-24},
   url = {https://doi.org/10.1080/19942060.2023.2225584},
@@ -46,7 +46,7 @@ Hydrodynamic model outputs are used in urban flood risk modelling, flood alert s
   volume = {17},
   shortjournal = {Eng. Appl. Comput. Fluid Mech.},
   journaltitle = {Engineering Applications of Computational Fluid Mechanics},
-  date = {2023-03-20},
+  date = {2023-12-31},
   author = {Garcia, M. and Juan, A. and Doss-Gollin, J. and Bedient, P.},
   shorttitle = {Modularization},
   title = {Leveraging Mesh Modularization to Lower the Computational Cost of Localized Updates to Regional {{2D}} Hydrodynamic Model Outputs},

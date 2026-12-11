@@ -4,7 +4,7 @@ author:
   - "**Yuchen Lu**"
   - Benjamin Seiyon Lee
   - "**James Doss-Gollin**"
-date: 2025-08
+date: 2025-09-30
 details: "Environmental Research: Climate"
 year: 2025
 volume: "4"
@@ -33,7 +33,7 @@ Precipitation exceedance probabilities are widely used in engineering design, ri
 
 ```bibtex
 @article{lu_spatiotemporal:2025,
-  file = {/Users/jd82/Zotero/storage/EJIQ36CH/extracted-docling.md;/Users/jd82/Zotero/storage/VLUHZNJA/Lu et al. - 2025 - Bayesian spatiotemporal nonstationary model quantifies robust increases in daily extreme rainfall ac.pdf;/Users/jd82/Zotero/storage/W58PRA8K/extracted-pymupdf.md},
+  file = {/Users/jdossgollin/Zotero/storage/VLUHZNJA/Lu et al. - 2025 - Bayesian spatiotemporal nonstationary model quantifies robust increases in daily extreme rainfall ac.pdf},
   langid = {english},
   urldate = {2025-08-23},
   url = {https://dx.doi.org/10.1088/2752-5295/adf56e},
@@ -43,9 +43,9 @@ Precipitation exceedance probabilities are widely used in engineering design, ri
   pages = {035016},
   number = {3},
   volume = {4},
-  shortjournal = {Environ. Res. Clim.},
+  shortjournal = {Environ. Res.: Clim.},
   journaltitle = {Environmental Research: Climate},
-  date = {2025-08},
+  date = {2025-09-30},
   author = {Lu, Yuchen and Lee, Benjamin Seiyon and Doss-Gollin, James},
   shorttitle = {Spatiotemporal},
   title = {Bayesian Spatiotemporal Nonstationary Model Quantifies Robust Increases in Daily Extreme Rainfall across the Western Gulf Coast},

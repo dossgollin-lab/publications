@@ -29,6 +29,7 @@ O emprego de cisternas para captação de água de chuva como uma alternativa de
 
 ```bibtex
 @inproceedings{doss-gollin_simposio:2014,
+  file = {/Users/jdossgollin/Zotero/storage/DTEYSM95/Doss-Gollin et al. - 2014 - Considerações sobre a sustentabilidade hídrica de cisternas para captação de chuva no semiárido bras.pdf},
   open = {true},
   langid = {english},
   doi = {10.13140/rg.2.1.4086.4807},

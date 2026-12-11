@@ -37,6 +37,7 @@ Abstract The Mississippi River system drains 41\% of the contiguous United State
 
 ```bibtex
 @article{hancock_mississippitrends:2026,
+  langid = {english},
   url = {https://doi.org/10.1175/jcli-d-25-0340.1},
   doi = {10.1175/jcli-d-25-0340.1},
   publisher = {American Meteorological Society},
@@ -48,6 +49,6 @@ Abstract The Mississippi River system drains 41\% of the contiguous United State
   date = {2026-05-01},
   author = {Hancock, Christopher L. and Dee, Sylvia G. and Haider, Muhammad Rezaul and Doss-Gollin, James and Lehner, Flavio and Murphy, Kelsey and Muñoz, Samuel E.},
   shorttitle = {Mississippi Trends},
-  title = {Twenty-{{First-Century Hydrological Trends}} in the {{Mississippi River Basin Intensify}} the {{East}}–{{West Moisture Gradient}}},
+  title = {Twenty-First-Century Hydrological Trends in the Mississippi River Basin Intensify the East–West Moisture Gradient},
 }
 ```

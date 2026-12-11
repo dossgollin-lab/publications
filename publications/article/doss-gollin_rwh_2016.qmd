@@ -36,7 +36,7 @@ During the past two decades, government efforts to provide water access to rural
 
 ```bibtex
 @article{doss-gollin_rwh:2016,
-  file = {/Users/jd82/Zotero/storage/M58IEYX6/Doss-Gollin et al-Analytic modeling of rainwater harvesting in the Brazilian Semiarid Northeast.pdf},
+  file = {/Users/jdossgollin/Zotero/storage/M58IEYX6/Doss-Gollin et al-Analytic modeling of rainwater harvesting in the Brazilian Semiarid Northeast.pdf},
   repo = {https://github.com/jdossgollin/2014-matlab-cisternas-brasil},
   langid = {english},
   url = {http://doi.wiley.com/10.1111/1752-1688.12376},

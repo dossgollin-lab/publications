@@ -5,7 +5,7 @@ author:
   - Sylvia Dee
   - "**James Doss-Gollin**"
   - Samuel E. Muñoz
-date: 2026-01-01
+date: 2026-05-28
 details: "Geophysical Research Letters"
 year: 2026
 volume: "53"
@@ -34,7 +34,7 @@ Volatility and unpredictability of hydroclimate systems stresses planning and ri
 
 ```bibtex
 @article{odonnell_whiplash:2026,
-  file = {/Users/jd82/Zotero/storage/3V92E8J6/O’Donnell et al. - 2026 - Hydrologic whiplash in the Mississippi river basin mechanisms and projections.pdf;/Users/jd82/Zotero/storage/ZSP6HCML/2026GL122807.html},
+  file = {/Users/jdossgollin/Zotero/storage/3V92E8J6/O’Donnell et al. - 2026 - Hydrologic whiplash in the Mississippi river basin mechanisms and projections.pdf},
   keywords = {CESM2,hydroclimate extremes,hydrologic whiplash,Mississippi River},
   langid = {english},
   urldate = {2026-05-12},
@@ -46,7 +46,7 @@ Volatility and unpredictability of hydroclimate systems stresses planning and ri
   volume = {53},
   shortjournal = {Geophys. Res. Lett.},
   journaltitle = {Geophysical Research Letters},
-  date = {2026},
+  date = {2026-05-28},
   author = {O’Donnell, Michelle and Dee, Sylvia and Doss-Gollin, James and Muñoz, Samuel E.},
   shorttitle = {Whiplash},
   title = {Hydrologic Whiplash in the {{Mississippi}} River Basin: Mechanisms and Projections},

@@ -33,7 +33,7 @@ The property damaged and the lives disrupted by recent hurricanes, floods, droug
 
 ```bibtex
 @article{doss-gollin_fatalism:2020,
-  file = {/Users/jd82/Zotero/storage/G49YEYJJ/Doss-Gollin et al-Adaptation over fatalism.pdf},
+  file = {/Users/jdossgollin/Zotero/storage/G49YEYJJ/Doss-Gollin et al-Adaptation over fatalism.pdf},
   open = {true},
   langid = {english},
   urldate = {2020-01-29},
@@ -41,7 +41,7 @@ The property damaged and the lives disrupted by recent hurricanes, floods, droug
   doi = {10.1061/(asce)wr.1943-5452.0001190},
   number = {4},
   volume = {146},
-  shortjournal = {J. Water Resour. Plan. Manag.},
+  shortjournal = {J. Water Resour. Plann. Manage.},
   journaltitle = {Journal of Water Resources Planning and Management},
   date = {2020-04-01},
   author = {Doss-Gollin, James and Farnham, David J. and Ho, Michelle and Lall, Upmanu},

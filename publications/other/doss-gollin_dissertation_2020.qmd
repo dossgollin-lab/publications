@@ -27,7 +27,7 @@ Infrastructure systems around the world face immediate crises and smoldering lon
 
 ```bibtex
 @thesis{doss-gollin_dissertation:2020,
-  file = {/Users/jd82/Zotero/storage/CQ9WSJRM/Doss-Gollin_2020_Sequential Adaptation through Prediction of Structured Climate Risk.pdf},
+  file = {/Users/jdossgollin/Zotero/storage/CQ9WSJRM/Doss-Gollin_2020_Sequential Adaptation through Prediction of Structured Climate Risk.pdf},
   open = {true},
   langid = {english},
   urldate = {2020-07-31},

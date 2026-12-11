@@ -5,7 +5,7 @@ author:
   - David J. Farnham
   - Scott Steinschneider
   - Upmanu Lall
-date: 2019-06-07
+date: 2019-07
 details: "Earth's Future"
 year: 2019
 volume: "7"
@@ -37,7 +37,7 @@ The assessment and implementation of structural or financial instruments for cli
 
 ```bibtex
 @article{doss-gollin_robustadaptation:2019,
-  file = {/Users/jd82/Zotero/storage/8FBZLT7H/Doss-Gollin et al_2019_Robust adaptation to multiscale climate variability.pdf},
+  file = {/Users/jdossgollin/Zotero/storage/8FBZLT7H/Doss-Gollin et al_2019_Robust adaptation to multiscale climate variability.pdf},
   repo = {https://github.com/jdossgollin/2018-robust-adaptation-cyclical-risk},
   open = {true},
   langid = {english},
@@ -48,9 +48,9 @@ The assessment and implementation of structural or financial instruments for cli
   pages = {734--747},
   number = {7},
   volume = {7},
-  shortjournal = {Earths Future},
+  shortjournal = {Earth's Future},
   journaltitle = {Earth's Future},
-  date = {2019-06-07},
+  date = {2019-07},
   author = {Doss-Gollin, James and Farnham, David J. and Steinschneider, Scott and Lall, Upmanu},
   shorttitle = {Robust Adaptation},
   title = {Robust Adaptation to Multiscale Climate Variability},

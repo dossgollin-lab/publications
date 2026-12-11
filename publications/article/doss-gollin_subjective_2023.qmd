@@ -37,7 +37,8 @@ Projections of nonstationary climate risks can vary considerably from one source
 
 ```bibtex
 @article{doss-gollin_subjective:2023,
-  file = {/Users/jd82/Zotero/storage/8YRHIY8T/Doss-Gollin and Keller - 2022 - A subjective Bayesian framework for synthesizing d.pdf;/Users/jd82/Zotero/storage/R3EJ4E5Q/extracted-pymupdf.md},
+  file = {/Users/jdossgollin/Zotero/storage/8YRHIY8T/Doss-Gollin and Keller - 2022 - A subjective Bayesian framework for synthesizing d.pdf;/Users/jdossgollin/Zotero/storage/KT3J5XLF/Doss-Gollin and Keller - 2023 - A Subjective Bayesian Framework for Synthesizing Deep Uncertainties in Climate Risk Management.pdf},
+  keywords = {Bayesian statistics,climate adaptation,climate risk management,decision making under deep uncertainty,house elevation},
   repo = {https://github.com/jdossgollin/2022-elevation-robustness},
   preprint = {https://doi.org/10.1002/essoar.10511798.4},
   langid = {english},
@@ -47,11 +48,11 @@ Projections of nonstationary climate risks can vary considerably from one source
   issn = {2328-4277},
   number = {1},
   volume = {11},
-  shortjournal = {Earths Future},
+  shortjournal = {Earth's Future},
   journaltitle = {Earth's Future},
   date = {2023-01},
   author = {Doss-Gollin, James and Keller, Klaus},
   shorttitle = {Subjective},
-  title = {A Subjective Bayesian Framework for Synthesizing Deep Uncertainties in Climate Risk Management},
+  title = {A Subjective {{Bayesian}} Framework for Synthesizing Deep Uncertainties in Climate Risk Management},
 }
 ```

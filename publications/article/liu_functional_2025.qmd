@@ -33,7 +33,7 @@ Functional data analysis, which models data as realizations of random functions 
 
 ```bibtex
 @article{liu_functional:2025,
-  file = {/Users/jd82/Zotero/storage/DQLE5WI2/Liu et al. - 2025 - Bayesian functional graphical models with change-point detection.pdf},
+  file = {/Users/jdossgollin/Zotero/storage/DQLE5WI2/Liu et al. - 2025 - Bayesian functional graphical models with change-point detection.pdf},
   langid = {english},
   urldate = {2025-01-06},
   url = {https://www.sciencedirect.com/science/article/pii/S0167947324002068},
